@@ -1,5 +1,17 @@
 # Social Media Design Checklist
 
+## Design tools
+
+| Tool | What it does |
+| --- | --- |
+| [Social Post Check](https://abuzahid791-hub.github.io/social-media-design-checklist/) | Checks individual posts and audits a campaign batch with CSV export. |
+| [Contrast checker](https://abuzahid791-hub.github.io/social-media-design-checklist/toolkit.html#contrast) | Previews a text and background pair and calculates its contrast ratio. |
+| [Image resizer](https://abuzahid791-hub.github.io/social-media-design-checklist/toolkit.html#resizer) | Fits or center-crops artwork and exports PNGs in three social sizes. |
+| [Campaign brief builder](https://abuzahid791-hub.github.io/social-media-design-checklist/toolkit.html#brief) | Creates a downloadable Markdown production brief from campaign inputs. |
+
+Open `toolkit.html` locally to use the three new tools offline. Each has an example or a working default to try.
+
+
 ## Try Social Post Check
 
 [Open the web demo](https://abuzahid791-hub.github.io/social-media-design-checklist/) or download the repository and open `index.html` in your browser.
