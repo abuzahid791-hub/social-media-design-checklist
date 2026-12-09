@@ -1,5 +1,16 @@
 # Social Media Design Checklist
 
+## Try Social Post Check
+
+[Open the web demo](https://abuzahid791-hub.github.io/social-media-design-checklist/) or download the repository and open `index.html` in your browser.
+
+1. Click **Try sample** to see how a call to action can land under a vertical placement overlay.
+2. Choose your own image and target format. Review the dimensions, file size, and phone-size preview.
+3. Toggle the safe-zone guides. Use them as approximate margins and check the final placement in the target app.
+
+Image files stay in your browser. The checker has no external dependencies.
+
+
 Use this checklist to review a social graphic before sharing it with a client or publishing it.
 
 ## Layout and copy
