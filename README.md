@@ -1,2 +1,21 @@
-# social-media-design-checklist
-A practical checklist for reviewing social media graphics and preparing them for export.
+# Social Media Design Checklist
+
+Use this checklist to review a social graphic before sharing it with a client or publishing it.
+
+## Layout and copy
+
+- [ ] Check the approved headline, offer, dates, and call to action against the brief.
+- [ ] Preview at phone size. The headline and main visual should be easy to identify at a glance.
+- [ ] Check contrast behind text and keep important elements clear of interface overlays and crop edges.
+
+## Brand and assets
+
+- [ ] Use the approved logo, colors, and fonts.
+- [ ] Compare product names, packaging text, and colors with the original approved assets.
+- [ ] Verify that images and fonts are cleared for the intended use.
+
+## Export
+
+- [ ] Confirm the dimensions for each placement and preview each crop.
+- [ ] Open the exported file and check for clipped text, blurry details, or color shifts.
+- [ ] Name the final file with the campaign, placement, and version.
