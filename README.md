@@ -30,3 +30,12 @@ Use this checklist to review a social graphic before sharing it with a client or
 - [ ] Confirm the dimensions for each placement and preview each crop.
 - [ ] Open the exported file and check for clipped text, blurry details, or color shifts.
 - [ ] Name the final file with the campaign, placement, and version.
+
+
+## Audit a campaign export
+
+1. Pick a target format and choose multiple images under **Campaign batch audit**.
+2. Review exact matches, same-ratio files at a different size, aspect-ratio mismatches, and unreadable files. Switch formats to recheck the same batch.
+3. Download the CSV to share the results with a teammate or attach them to a handoff. Files aren’t uploaded. The CSV includes filenames, dimensions, file size, check results, and the target format.
+
+Use **Try batch sample** to see all four outcomes without selecting any files. Safe-zone guides are for visual review in the single-image preview.
